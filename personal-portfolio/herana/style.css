@@ -1,0 +1,157 @@
+/* General Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #1e1e1e;
+  color: #fff;
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #111;
+  height: 100vh;
+  padding: 30px 15px;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  color: #ccc;
+  font-weight: bold;
+  margin: 20px 0;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #4caf50; /* Green hover */
+}
+
+.sidebar a i {
+  margin-right: 10px;
+}
+
+/* Main Section */
+.main {
+  margin-left: 220px; /* match sidebar */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: calc(100% - 220px);
+  gap: 80px;
+}
+
+/* Text Section */
+.content-text h1 {
+  font-size: 2.8rem;
+  margin: 0;
+}
+
+.content-text h1 span {
+  color: #4caf50;
+}
+
+/* Animate only the "A Web Developer" */
+.content-text h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  color: #ccc;
+  margin-top: 10px;
+
+  /* Typing effect */
+  border-right: 2px solid #4caf50;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: typing 4s steps(20, end) infinite, blink 0.6s step-end infinite alternate;
+}
+
+/* Typing animation */
+@keyframes typing {
+  0% { width: 0 }
+  50% { width: 14ch }  /* "A Web Developer" length */
+  100% { width: 0 }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+.buttons {
+  margin-top: 20px;
+}
+
+.buttons .btn {
+  display: inline-block;
+  margin-right: 15px;
+  padding: 12px 24px;
+  background: #4caf50;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.buttons .btn:hover {
+  background: #43a047;
+}
+
+/* Profile Section */
+.profile {
+  position: relative;
+}
+
+.profile img {
+  width: 250px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+/* Decorative Corners */
+.profile::before,
+.profile::after {
+  content: '';
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  
+}
+
+.profile::before {
+  top: -15px;
+  left: -15px;
+  border-right: none;
+  border-bottom: none;
+}
+
+.profile::after {
+  bottom: -15px;
+  right: -15px;
+  border-left: none;
+  border-top: none;
+}
+
+/* Social Icons */
+.social-icons {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.social-icons a {
+  margin: 0 10px;
+  font-size: 22px;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #4caf50;
+}
